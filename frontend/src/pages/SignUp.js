@@ -65,7 +65,7 @@ const SignUp = () => {
               <input
                 type="text"
                 name="firstName"
-                placeholder="John"
+                placeholder=""
                 value={formData.firstName}
                 onChange={handleChange}
               />
@@ -75,7 +75,7 @@ const SignUp = () => {
               <input
                 type="text"
                 name="lastName"
-                placeholder="Doe"
+                placeholder=""
                 value={formData.lastName}
                 onChange={handleChange}
               />
@@ -87,7 +87,7 @@ const SignUp = () => {
             <input
               type="email"
               name="email"
-              placeholder="john@example.com"
+              placeholder=""
               value={formData.email}
               onChange={handleChange}
             />
